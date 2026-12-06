@@ -1,5 +1,5 @@
 # Advent of code 2026 solutions
-This repo contains my solutions for the 2026 edition of Advent of Code(https://adventofcode.com/). 
+This repo contains my solutions for the 2026 edition of Advent of Code (https://adventofcode.com/). 
 ## File and script structure
 The repo contains folders for each days task in python. Part one and two are marked inside the common python script. The script contains also a setup part required for both parts of the task. The code takes input from a named .txt file which you can find in the problem folder.
 ## How to run
